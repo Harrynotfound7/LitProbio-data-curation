@@ -1,0 +1,51 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+config.py
+
+# Research data and generated outputs
+*.csv
+*.xlsx
+*.xls
+*.json
+*.jsonl
+*.ndjson
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pdf
+*.xml
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.gz
+data/
+dataset/
+datasets/
+output/
+outputs/
+results/
+raw_data/
+processed_data/
+
+# Python and development artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tmp/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
