@@ -1,11 +1,11 @@
-# ProbiEase Data Curation Pipeline
+# LitProbio Data Curation Pipeline
 
 This repository contains the main scripts used for literature retrieval and
 LLM-assisted structured information extraction during the construction of the
-ProbiEase database.
+**LitProbio: a literature-curated database of probiotic characteristics and disease associations**.
 
 The code is provided to document the principal literature-processing methods.
-It is not intended to reproduce the complete ProbiEase database or every
+It is not intended to reproduce the complete LitProbio database or every
 curation step used by the project.
 
 ## Overview
@@ -27,7 +27,7 @@ Manual review and database curation
 ## Repository structure
 
 ```text
-ProbiEase-data-pipeline/
+ProbiEase-data-curation/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
@@ -142,7 +142,7 @@ DashScope terms, rate limits, and charges.
 
 No research dataset is included in this repository.
 
-The ProbiEase dataset is distributed separately through the project website
+The LitProbio dataset is distributed separately through the project website
 and/or a public research data repository. Generated PubMed records, model
 responses, intermediate files, PDFs, spreadsheets, and final database tables
 must not be committed to this code repository.
@@ -156,7 +156,7 @@ full automation used for supplementary microbial-resource curation.
 
 ## Citation
 
-If you use this code, please cite the ProbiEase database article.
+If you use this code, please cite the LitProbio database article.
 
 Full citation details will be added after publication.
 
