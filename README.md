@@ -27,7 +27,7 @@ Manual review and database curation
 ## Repository structure
 
 ```text
-ProbiEase-data-curation/
+LitProbio-data-curation/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
